@@ -1,0 +1,29 @@
+.add-container {
+  padding: 16px;
+  max-width: 360px;
+}
+ 
+.form-row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+ 
+.form-row label {
+  margin-bottom: 4px;
+}
+ 
+.form-row input {
+  padding: 6px;
+}
+ 
+.address {
+  background: #eee;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+ 
+button {
+  padding: 8px 16px;
+  cursor: pointer;
+}
